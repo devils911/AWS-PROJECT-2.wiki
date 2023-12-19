@@ -19,3 +19,20 @@ Choose Create key pair
 This is the Stack file 
 
 [Setting up remote Access to VPC Resources in Cloudformation template](https://static.us-east-1.prod.workshops.aws/public/98f3afb9-715e-4223-be29-9b554dfb6d53/static/selfhostedworkshop.yaml)
+
+**Click Next**
+For stack name enter Setting-up-remote-Access
+For this callbackURL enter your own domainname
+EC2KeyPair is the pair we made earlier (ws-default-keypair)
+Intstance type t3.micro
+Click Next
+
+1.Create Amazon Cognito users
+2.Create AWS Verified Access trust provider using Amazon Cognito
+3. Create AWS Verified Access Instance
+4. Create AWS Verified Access Groups with basic policy
+5. Create AWS Verified Access Endpoint
+6. Update Amazon Route 53
+7. Test the application
+
+Create your Amazon Cognito User
