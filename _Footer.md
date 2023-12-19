@@ -18,7 +18,7 @@ Choose Create key pair
 **Go to CloudFormation and click on create stack and upload template file (with new resources)**
 This is the Stack file 
 
-'''yaml
+'''python
 AWSTemplateFormatVersion: 2010-09-09
 Description: Creates 1 VPCs with 2 AZ, 2 Subnets, 1 NLB with EC2 as Target, 1 ALB with fixed response. This template includes an EC2 nginx web server in a single AZ with SSM Instance Profile.
              **WARNING** This template creates an Amazon EC2 instance. You will be billed for the AWS resources used if you create a stack from this template.
